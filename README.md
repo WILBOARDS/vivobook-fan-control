@@ -5,7 +5,7 @@ a Qt 6 graphical window and a `fanctl`-style command line, packaged as a `.deb`.
 
 ![Vivobook Fan Control GUI](docs/screenshot.png)
 
-The M7400QE (Ryzen 9 7940HS / RTX 3050) exposes its fans through the kernel's `asus`
+The M7400QE (Ryzen 5 5600H / RTX 3050) exposes its fans through the kernel's `asus`
 hwmon driver, which on this model offers only a **control mode** per fan — firmware
 automatic, or forced full speed. This tool reads both fans plus their temperatures and
 lets you switch between those two modes from the GUI or the shell.
